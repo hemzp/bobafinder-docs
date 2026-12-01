@@ -3,6 +3,7 @@
 * Getting started
 
   * [What is BobaFinder?](README.md)
+  * [Getting started with BobaFinder](getting-started.md)
   * [Download and set up BobaFinder](download-and-set-up.md)
 
 * Use BobaFinder
