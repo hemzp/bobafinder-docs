@@ -1,16 +1,15 @@
 <!-- _sidebar.md -->
 
-## &nbsp; ENGL 396
+* Getting started
 
-* [Home](README.md)
+  * [What is BobaFinder?](README.md)
+  * [Download and set up BobaFinder](download-and-set-up.md)
 
-* First Group
+* Use BobaFinder
 
-  * [Doc One](docone.md)
-  * [Doc Two](doctwo.md)
-  * [Doc Three](docthree.md)
-  
-* Second Group 
+  * [Find boba shops near you](find-nearby.md)
+  * [Rate and review a boba shop](rate-and-review.md)
 
-  * [Doc Four](docfour.md)
-  * [Doc Five](docfive.md)
+* Reference
+
+  * [BobaFinder reference](reference.md)
